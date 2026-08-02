@@ -24,7 +24,7 @@ export default function AdminPage() {
       const adminEmails = [
         'akeshdulanjana@gmail.com',
         'empdiro99@gmail.com',
-        'manager@dharacollection.com'
+        'dhara.rentals@gmail.com'
       ];
 
       const userEmail = session.user.email;
